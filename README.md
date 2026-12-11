@@ -100,8 +100,7 @@ Ingeniero de Sistemas (UPC) con **7 años** construyendo apps web y móviles. Me
 ## <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Bar%20chart/3D/bar_chart_3d.png" width="28" align="center" /> Actividad
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pdrgrds&theme=tokyonight" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pdrgrds&theme=tokyonight" />
+  <img width="100%" src="https://raw.githubusercontent.com/pdrgrds/pdrgrds/output/stats.svg" alt="Contribuciones del último año" />
 </p>
 
 <picture>
