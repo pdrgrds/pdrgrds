@@ -1,6 +1,6 @@
 <!-- ═══════════════════════ HEADER ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:4c1d95,100:7c3aed&text=Pedro%20Grados&fontColor=ffffff&fontSize=52&fontAlignY=42&desc=Senior%20Mobile%20%26%20Full%20Stack%20Developer&descAlignY=72&descSize=16&animation=fadeIn" width="100%" />
+  <img src="./assets/banner.svg" width="100%" alt="Pedro Grados · Senior Mobile & Full Stack Developer" />
 </p>
 
 <p align="center">
@@ -16,21 +16,41 @@
 
 <br/>
 
-## Hola, soy Pedro 👋
+## <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="30" align="center" /> Hola, soy Pedro
 
 Ingeniero de Sistemas (UPC) con **7 años** construyendo apps web y móviles. Me especializo en **React Native** y **PWA offline-first**: apps que siguen funcionando sin señal, en campo, y que llegan a producción.
 
-- 📱 **15+ apps** web y móviles en producción
-- 🔐 Login sin contraseña con **Passkeys** de punta a punta
-- 📉 **-40%** en tiempos de validación de pagos
-- 🤖 Uso **IA** (Claude Code, Copilot) para entregar más rápido, con criterio propio
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Mobile%20phone/3D/mobile_phone_3d.png" width="44" /><br/>
+<b>15+ apps</b><br/>
+<sub>web y móviles en producción</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Locked%20with%20key/3D/locked_with_key_3d.png" width="44" /><br/>
+<b>Passkeys</b><br/>
+<sub>login sin contraseña de punta a punta</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Chart%20decreasing/3D/chart_decreasing_3d.png" width="44" /><br/>
+<b>-40%</b><br/>
+<sub>en tiempos de validación de pagos</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Robot/3D/robot_3d.png" width="44" /><br/>
+<b>IA aplicada</b><br/>
+<sub>Claude Code y Copilot, con criterio propio</sub>
+</td>
+</tr>
+</table>
 
 > [!NOTE]
-> La mayor parte de mi trabajo vive en repositorios privados de empresa, por eso mis estadísticas incluyen contribuciones privadas.
+> La mayor parte de mi trabajo vive en repositorios privados de empresa.
 
 <br/>
 
-## 🛠️ Stack
+## <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Hammer%20and%20wrench/3D/hammer_and_wrench_3d.png" width="28" align="center" /> Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,ts,nextjs,nestjs,nodejs,prisma,postgres,mongodb,redis,docker,githubactions,figma&theme=dark&perline=12" />
@@ -46,42 +66,38 @@ Ingeniero de Sistemas (UPC) con **7 años** construyendo apps web y móviles. Me
 
 <br/>
 
-## ✨ Lo que construyo
+## <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Sparkles/3D/sparkles_3d.png" width="28" align="center" /> Lo que construyo
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-**📶 Offline-first**<br/>
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Antenna%20bars/3D/antenna_bars_3d.png" width="32" align="left" />
+<b>Offline-first</b><br/>
 <sub>Apps que funcionan sin señal y se sincronizan solas al volver la conexión.</sub>
-
 </td>
 <td width="50%" valign="top">
-
-**📸 Trabajo en campo**<br/>
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Camera%20with%20flash/3D/camera_with_flash_3d.png" width="32" align="left" />
+<b>Trabajo en campo</b><br/>
 <sub>Cámara, audio, firma digital, GPS y notificaciones push desde el celular.</sub>
-
 </td>
 </tr>
 <tr>
 <td valign="top">
-
-**🔑 Autenticación moderna**<br/>
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Key/3D/key_3d.png" width="32" align="left" />
+<b>Autenticación moderna</b><br/>
 <sub>Passkeys (WebAuthn), biometría y MFA.</sub>
-
 </td>
 <td valign="top">
-
-**🚢 De punta a punta**<br/>
+<img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Rocket/3D/rocket_3d.png" width="32" align="left" />
+<b>De punta a punta</b><br/>
 <sub>APIs en Node.js, colas con BullMQ/Redis, Docker y CI/CD.</sub>
-
 </td>
 </tr>
 </table>
 
 <br/>
 
-## 📊 Actividad
+## <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Bar%20chart/3D/bar_chart_3d.png" width="28" align="center" /> Actividad
 
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pdrgrds&theme=tokyonight" />
@@ -97,5 +113,6 @@ Ingeniero de Sistemas (UPC) con **7 años** construyendo apps web y móviles. Me
 <br/>
 
 <p align="center">
-  <sub>Gracias por pasar ✌️</sub>
+  <img src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Victory%20hand/Default/3D/victory_hand_3d_default.png" width="22" /><br/>
+  <sub>Gracias por pasar</sub>
 </p>
