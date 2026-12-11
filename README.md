@@ -84,8 +84,8 @@ Ingeniero de Sistemas (UPC) con **7 años** construyendo apps web y móviles. Me
 ## 📊 Actividad
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=pdrgrds&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=a78bfa&icon_color=7c3aed&locale=es" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pdrgrds&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=a78bfa&locale=es&langs_count=6" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pdrgrds&theme=tokyonight" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pdrgrds&theme=tokyonight" />
 </p>
 
 <picture>
